@@ -1,0 +1,56 @@
+:root {
+    --purple: rgba(121, 73, 255, 1);
+    --padding: 20px;
+    --br: 2px solid var(--purple);
+    --br-w: 2px solid var(white);
+}
+
+body {
+    background: white;
+    display: flex;
+    flex-direction: column;
+    font-family: monospace;
+}
+
+h1 {
+    margin: 25px auto;
+}
+
+.tabs-box {
+    margin: 200px auto;
+    width: 760px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.tab {
+    color: black;
+    font-size: 16px;
+    padding:10px 8px;
+    display: flex;
+    justify-content: baseline;
+    border-bottom: var(--br-w);
+}
+.tab.active {
+    color: var(--purple);
+    border-bottom: var(--br);
+    font-size: 16px;
+}
+
+.done {
+    display: none;
+
+
+}
+
+.done.active, .alert.active  {
+    display: inline-block;
+    margin-left: 5px;
+}
+
+.alert {
+    display: none;
+    width: 20px;
+}
+
